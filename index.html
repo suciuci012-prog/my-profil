@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>fortopolio saya - Suci</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background-color: #fce4ec;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            display: flex;
+            background: #fdf2f7;
+            width: 900px;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+        }
+
+        /* --- KIRI --- */
+        .kiri {
+            padding: 40px;
+            flex: 1.5;
+            position: relative;
+        }
+
+        .kode { font-weight: bold; color: #888; font-size: 14px; }
+        .garis { width: 50px; height: 3px; background: #d81b60; margin: 10px 0; }
+
+        /* Ubah Badge jadi tombol yang bisa di-klik */
+        .badge {
+            display: inline-block;
+            background: #ff4081;
+            color: white;
+            padding: 8px 15px;
+            border-radius: 50px;
+            font-size: 12px;
+            text-decoration: none;
+            transition: 0.3s;
+            cursor: pointer;
+            margin-right: 10px;
+        }
+        .badge:hover { background: #d81b60; transform: scale(1.05); }
+
+        .bintang { color: #fbc02d; font-weight: bold; display: inline-block; }
+
+        h1 { font-size: 3rem; margin: 20px 0; color: #333; }
+
+        p { line-height: 1.6; color: #555; margin-bottom: 25px; }
+
+        /* Pengalaman Styling */
+        .pengalaman h3 { margin-bottom: 15px; color: #d81b60; }
+        .item {
+            display: flex;
+            align-items: center;
+            background: rgba(255, 255, 255, 0.6);
+            padding: 10px 15px;
+            border-radius: 12px;
+            margin-bottom: 10px;
+            transition: 0.3s;
+        }
+        .item:hover { transform: translateX(10px); background: #fff; }
+        .item span {
+            background: #d81b60;
+            color: white;
+            padding: 5px 10px;
+            border-radius: 8px;
+            font-size: 12px;
+            margin-right: 15px;
+            font-weight: bold;
+        }
+        .item p { margin: 0; font-size: 14px; font-weight: 500; }
+
+        /* TOMBOL WHATSAPP BARU */
+        .btn-contact {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #25D366;
+            color: white;
+            text-decoration: none;
+            padding: 12px 20px;
+            border-radius: 12px;
+            font-weight: 600;
+            margin-top: 20px;
+            transition: 0.3s;
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.3);
+        }
+        .btn-contact:hover { background: #128C7E; transform: translateY(-3px); }
+        .btn-contact img { width: 20px; margin-right: 10px; filter: brightness(0) invert(1); }
+
+        .website { margin-top: 20px; font-size: 12px; color: #d81b60; font-weight: bold; }
+
+        /* --- KANAN --- */
+        .kanan {
+            flex: 1;
+            background: #000;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .atas {
+            flex: 2;
+            overflow: hidden;
+        }
+        .atas img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: 0.9;
+        }
+
+        .bawah {
+            flex: 1;
+            padding: 30px;
+            background: #111;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+        .bawah h2 { font-size: 16px; font-weight: 300; line-height: 1.8; }
+
+        /* Responsif untuk HP */
+        @media (max-width: 768px) {
+            .container { flex-direction: column; width: 100%; }
+            .kiri, .kanan { flex: none; }
+            .atas img { height: 300px; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <div class="kiri">
+    <p class="kode">P. 02</p>
+    <div class="garis"></div>
+
+    <a href="https://wa.me/628123456789" class="badge">Open to Work</a>
+    <div class="bintang">★ 5.0</div>
+
+    <h1>Fortopolio saya</h1>
+<p>
+        suci syaharani </p>
+    <p>
+        Mahasiswi <b>D3 Manajemen Informatika</b> yang berfokus pada pemrograman dan pengolahan data. Senang belajar hal baru untuk solusi teknologi yang kreatif.
+        </p>
+
+    <div class="mini-skills">
+        <span class="skill-item">💻 Web Dev</span>
+        <span class="skill-item">📊 Data Entry</span>
+        <span class="skill-item">🗄️ SQL</span>
+        <span class="skill-item">🚀 Problem Solving</span>
+    </div>
+
+    <div class="pengalaman" id="contact" style="margin-top: 30px;">
+        <h3>Pengalaman Kerja</h3>
+        <div class="item">
+            <span>2025</span>
+            <p>Production Team – PT Daihan Global Indonesia</p>
+        </div>
+        <div class="item">
+            <span>2024</span>
+            <p>Production Team - PT Cosmo Technology</p>
+        </div>
+    </div>
+
+    <a href="https://wa.me/628123456789?text=Halo%20Suci,%20saya%20melihat%20portofolio%20Anda." target="_blank" class="btn-contact">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WA">
+        Hubungi Saya di WhatsApp
+    </a>
+
+    <p class="website">suciuci012@gmail.com</p>
+</div>
+
+    <div class="kanan">
+        <div class="atas">
+            <img src="foto.jpg.jpeg" alt="foto">
+        </div>
+        <div class="bawah">
+            <h2>Lulusan SMK Sultal Agung<br>D3 Manajemen</h2>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>

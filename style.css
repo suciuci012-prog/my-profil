@@ -1,0 +1,148 @@
+body {
+    background: rgb(234, 223, 231);
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+/* CONTAINER */
+.container {
+    display: flex;
+    height: 100vh;
+}
+
+/* KIRI */
+.kiri {
+    width: 60%;
+    padding: 60px;
+    position: relative;
+    color: white;
+}
+
+/* BACKGROUND FOTO */
+.kiri::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('gambar/bg.jpg') center/cover no-repeat;
+    filter: brightness(0.6); /* biar agak gelap */
+    z-index: -1;
+}
+/* BADGE MERAH */
+.badge {
+    position: absolute;
+    top: 60px;
+    right: 100px;
+    background: #ff5a5a;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-size: 14px;
+    color: black;
+}
+
+/* BINTANG */
+.bintang {
+    position: absolute;
+    top: 60px;
+    right: 40px;
+    font-size: 30px;
+    color: #bd8181;
+}
+
+/* JUDUL */
+.kiri h1 {
+    letter-spacing: 2px;   /* jarak antar huruf */
+    line-height: 1.2;      /* jarak antar baris */
+}
+
+/* TEXT */
+.kiri p {
+    max-width: 400px;
+    margin-bottom: 15px;
+    color: #333;
+    line-height: 1.6;
+}
+.pengalaman {
+    margin-top: 20px;
+}
+
+.pengalaman h3 {
+    margin-bottom: 10px;
+    color: #ae6161;
+}
+
+/* ITEM */
+.item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+    background: rgba(0,0,0,0.05);
+    padding: 8px 12px;
+    border-radius: 10px;
+}
+
+/* TAHUN */
+.item span {
+    background: #c27373;
+    color: white;
+    font-size: 12px;
+    padding: 5px 8px;
+    border-radius: 8px;
+    margin-right: 10px;
+}
+
+/* TEXT */
+.item p {
+    margin: 0;
+    font-size: 14px;
+}
+
+.website {
+    position: absolute;
+    bottom: 30px;
+    color: #777;
+}
+
+/* KANAN */
+.kanan {
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ATAS (PINK) */
+.atas {
+    height: 70%;
+    background: #da7698;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.atas img {
+    width: 70%;
+}
+
+/* BAWAH (HITAM) */
+.bawah {
+    height: 30%;
+    background: black;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.bawah h2 {
+    font-family: serif;
+}
